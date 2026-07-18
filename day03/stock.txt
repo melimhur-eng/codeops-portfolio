@@ -1,0 +1,6 @@
+Paracetamol,15
+Amoxicillin,18
+Vitamin C,15
+Ibuprofen,5
+ORS,12
+New Medicine,7
